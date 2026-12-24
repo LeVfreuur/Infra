@@ -75,6 +75,10 @@ ingress:
       paths:
         - path: "/"
           pathType: Prefix
+    - host: wiki.penuchot.com
+      paths:
+        - path: "/"
+          pathType: Prefix
 
   tls: []
   #  - secretName: chart-example-tls
