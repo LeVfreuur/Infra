@@ -166,7 +166,7 @@ tls:
   ##       kubectl create secret generic SECRET_NAME --from-file=./keycloak.truststore.jks --from-file=./keycloak.keystore.jks
   ## NOTE: If tls.usePemCerts enabled, make sure the PEM key and cert are named 'tls.key' and 'tls.crt' respectively.
   ##
-  existingSecret: "keycloak-ls"
+  existingSecret: "keycloak-tls"
   certFilename: "tls.crt"
   certKeyFilename: "tls.key"
   # keystoreFilename: "keycloak.keystore.jks"
